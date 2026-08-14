@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+    html,
+    body {
+        @apply antialiased bg-gradient-to-br from-slate-50 to-slate-100 text-slate-800;
+        height: 100%;
+    }
+}
